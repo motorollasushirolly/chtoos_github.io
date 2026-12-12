@@ -1,4 +1,3 @@
 ---------------
-Link
+[Link](link.md)
 ---------------
-https://motorollasushirolly.github.io/chtoos_github.io/
